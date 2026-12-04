@@ -1,0 +1,8 @@
+[
+{"id":"kigali","name":"Kigali","type":"city","region":"Central","activities":[{"id":"kigali-memorial","name":"Genocide Memorial visit","cost":0},{"id":"kigali-food","name":"Kimironko food tour","cost":25000}]},
+{"id":"musanze","name":"Musanze","type":"mountain","region":"North","activities":[{"id":"gorilla","name":"Gorilla trekking","cost":1500000},{"id":"twin-lakes","name":"Twin Lakes hike","cost":30000}]},
+{"id":"rubavu","name":"Rubavu","type":"lake","region":"West","activities":[{"id":"kivu-beach","name":"Lake Kivu beach day","cost":15000},{"id":"kayak","name":"Kayaking","cost":40000}]},
+{"id":"nyungwe","name":"Nyungwe","type":"forest","region":"South","activities":[{"id":"canopy","name":"Canopy walk","cost":60000},{"id":"chimps","name":"Chimpanzee tracking","cost":250000}]},
+{"id":"akagera","name":"Akagera","type":"park","region":"East","activities":[{"id":"safari","name":"Game drive","cost":120000},{"id":"boat","name":"Boat safari","cost":50000}]},
+{"id":"huye","name":"Huye","type":"city","region":"South","activities":[{"id":"museum","name":"National Museum","cost":10000},{"id":"arboretum","name":"Arboretum walk","cost":5000}]}
+]
